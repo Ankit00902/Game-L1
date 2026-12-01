@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HIT MACHAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="g"></canvas>
+
+<div class="hud" id="hud" hidden>
+  <div class="row">
+    <button class="btn" id="cl" aria-label="Close game">✕</button>
+    <button class="btn" id="snd" aria-label="Sound on or off">Sound: On</button>
+  </div>
+  <div class="sc"><div class="big" id="kills">0</div><div class="sub">AURA+</div><div class="sub" id="best">Best Aura 0</div></div>
+  <div class="row">
+    <div class="pill" id="lives" aria-label="Lives left">♥♥♥</div>
+    <button class="btn" id="pz">Pause</button>
+  </div>
+</div>
+
+<div class="ov" id="loading">
+  <h1>PAPPA! BODYGUARD</h1>
+  <div class="bar"><i id="bar"></i></div>
+  <div>Ghee re-filing</div>
+</div>
+
+<div class="ov" id="menu" hidden>
+  <h1>PAPPA!!! BODYGUARD</h1>
+  <canvas id="mk" width="240" height="190"></canvas>
+  <button class="play" id="play">PLAY</button>
+  <div class="how">
+    <b>How to play</b>
+    <ol>
+      <li>Hold the mouse or your finger on the screen to aim the dashed line.</li>
+      <li>Release to fire the beam along the line.</li>
+      <li>Hit every mosquito before it crosses the screen.</li>
+      <li>Three bites and the game is over.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="ov soft" id="pause" hidden>
+  <h2>Paused</h2>
+  <button class="play" id="resume">RESUME</button>
+</div>
+
+<div class="ov soft" id="over" hidden>
+  <h2>GHEE KHATAM !</h2>
+  <div class="score" id="final">Total Aura+: 0</div>
+  <button class="play" id="restart">RESTART</button>
+</div>
+
+<script src="config.js"></script>
+<script src="audio.js"></script>
+<script src="drawing.js"></script>
+<script src="loader.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
